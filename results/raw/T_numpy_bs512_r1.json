@@ -1,0 +1,67 @@
+{
+  "backend": "numpy",
+  "batch_size": 512,
+  "epochs": 3,
+  "lr": 0.1,
+  "n_train": 60000,
+  "iters_per_epoch": 118,
+  "synthetic": false,
+  "transfer_s": 0.0,
+  "h2d_s": 0.0,
+  "d2h_s": 0.0,
+  "compute_s": 5.211756600008812,
+  "total_s": 5.211756600008812,
+  "eval_s": 0.11024720000568777,
+  "test_acc": 0.926,
+  "loss_por_época": [
+    0.633581640625,
+    0.3000216145833333,
+    0.246249169921875
+  ],
+  "test_loss_por_época": [
+    null,
+    null,
+    0.24613310396671295
+  ],
+  "test_acc_por_época": [
+    null,
+    null,
+    0.926
+  ],
+  "epoch_times_s": [
+    1.756175099988468,
+    1.7331203000212554,
+    1.7224611999990884
+  ],
+  "cum_compute_s": [
+    1.756175099988468,
+    3.4892954000097234,
+    5.211756600008812
+  ],
+  "env": {
+    "python": "3.12.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "numpy": "2.5.5",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "threadpools": [
+        {
+          "api": "openblas",
+          "num_threads": 1
+        },
+        {
+          "api": "openmp",
+          "num_threads": 1
+        },
+        {
+          "api": "openblas",
+          "num_threads": 1
+        }
+      ]
+    },
+    "cpu_logical_cores": 12
+  }
+}

@@ -1,0 +1,17 @@
+C:\proyecto\.venv\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+{
+  "backend": "cupy",
+  "batch_size": 512,
+  "epochs": 3,
+  "transfer_s": 0.0832689999951981,
+  "compute_s": 0.5403021999518387,
+  "total_s": 0.6235711999470368,
+  "eval_s": 0.05933489999733865,
+  "test_acc": 0.926,
+  "loss_por_época": [
+    0.6335958333333334,
+    0.300032421875,
+    0.24625595703125
+  ]
+}

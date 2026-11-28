@@ -1,0 +1,72 @@
+{
+  "backend": "cupy",
+  "batch_size": 128,
+  "epochs": 3,
+  "lr": 0.1,
+  "n_train": 60000,
+  "iters_per_epoch": 469,
+  "synthetic": false,
+  "transfer_s": 0.07692199997836724,
+  "h2d_s": 0.07621779997134581,
+  "d2h_s": 0.0007042000070214272,
+  "compute_s": 2.278423700015992,
+  "total_s": 2.355345699994359,
+  "eval_s": 0.05449959999532439,
+  "test_acc": 0.9604,
+  "loss_por_época": [
+    0.36925087890625,
+    0.17540934244791667,
+    0.1285314453125
+  ],
+  "test_loss_por_época": [
+    null,
+    null,
+    0.1308801919221878
+  ],
+  "test_acc_por_época": [
+    null,
+    null,
+    0.9604
+  ],
+  "epoch_times_s": [
+    0.8599235999863595,
+    0.7476924000075087,
+    0.6708077000221238
+  ],
+  "cum_compute_s": [
+    0.8599235999863595,
+    1.6076159999938682,
+    2.278423700015992
+  ],
+  "env": {
+    "python": "3.12.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "numpy": "2.5.5",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "threadpools": [
+        {
+          "api": "openblas",
+          "num_threads": 1
+        },
+        {
+          "api": "openmp",
+          "num_threads": 1
+        },
+        {
+          "api": "openblas",
+          "num_threads": 1
+        }
+      ]
+    },
+    "cpu_logical_cores": 12,
+    "cupy": "14.2.0",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "cuda_runtime": 12090,
+    "cuda_driver": 13050,
+    "gpu_mem_gb": 6.0
+  }
+}
